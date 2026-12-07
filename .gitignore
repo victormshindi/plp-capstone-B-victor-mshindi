@@ -1,0 +1,23 @@
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep documentation in data
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
